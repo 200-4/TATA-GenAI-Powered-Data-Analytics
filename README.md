@@ -1,6 +1,6 @@
 # GenAI-Powered Data Analytics: Customer Delinquency
 
-![Project preview](https://github.com/200-4/TATA-GenAI-Powered-Data-Analytics/tree/master/assets/TATA.jpg)
+![Project preview](https://github.com/200-4/TATA-GenAI-Powered-Data-Analytics/tree/master/assets/TATA.png)
 
 
 ## Project overview
