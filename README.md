@@ -1,8 +1,7 @@
 # GenAI-Powered Data Analytics: Customer Delinquency
 
-![Project preview](https://github.com/your-username/your-repository/raw/main/assets/project-preview.png)
+![Project preview](https://github.com/200-4/TATA-GenAI-Powered-Data-Analytics/tree/master/assets/TATA.jpg)
 
-> Replace the image URL above with the GitHub URL for a screenshot or project image you add to `assets/`.
 
 ## Project overview
 
@@ -40,10 +39,8 @@ Collections teams need to identify accounts that may need timely assistance, pri
 ## Tools and technologies
 
 - **Microsoft Excel** — source workbook and data review.
-- **CSV** — cleaned analysis dataset.
 - **Python** — reproducible summary calculations and seeded income imputation, as documented in the analysis report.
 - **Generative AI** — assisted with structuring the analysis and drafting recommendations; reported numeric findings were calculated from the data.
-- **Git / GitHub** — version control and project sharing (initialize or connect this folder to your GitHub repository when ready).
 
 ## Skills demonstrated
 
@@ -76,14 +73,4 @@ Collections teams need to identify accounts that may need timely assistance, pri
 
 This is a small exploratory dataset with 80 positive examples and weak or surprising univariate relationships. Before operational use, confirm source definitions and target timing, review any fields that may overlap the outcome period, standardize verified categories, and evaluate a leakage-safe model with temporal validation, calibration, precision-recall measures, subgroup checks, and human review. The current project does not contain a validated production model.
 
-## Image
 
-Add a preview image or dashboard screenshot in `assets/`, then replace the placeholder image URL at the top with its GitHub URL, for example:
-
-```markdown
-![Project preview](https://github.com/your-username/your-repository/blob/main/assets/project-preview.png?raw=true)
-```
-
-## Usage
-
-The reports and presentation can be viewed directly. Open the Excel workbook or CSV in spreadsheet software for data inspection. This repository currently contains analysis deliverables rather than a packaged application or end-to-end model, so there is no application setup command.

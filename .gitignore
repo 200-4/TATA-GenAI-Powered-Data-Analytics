@@ -2,7 +2,8 @@
 .env
 .env.*
 !.env.example
-
+*.docx
+.xlsx
 # Python artifacts
 __pycache__/
 *.py[cod]
